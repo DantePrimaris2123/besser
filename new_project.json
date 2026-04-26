@@ -1,0 +1,2350 @@
+{
+  "id": "project_1777165585797_m5tyqx398",
+  "type": "Project",
+  "schemaVersion": 3,
+  "name": "New_Project",
+  "description": "Modern workspace project for UML, GUI and quantum modeling.",
+  "owner": "BESSER User",
+  "createdAt": "2026-04-26T01:06:25.797Z",
+  "currentDiagramType": "ClassDiagram",
+  "currentDiagramIndices": {
+    "ClassDiagram": 0,
+    "ObjectDiagram": 0,
+    "StateMachineDiagram": 0,
+    "AgentDiagram": 0,
+    "GUINoCodeDiagram": 0,
+    "QuantumCircuitDiagram": 0
+  },
+  "diagrams": {
+    "ClassDiagram": [
+      {
+        "id": "8b0fa134-52c8-472f-9fba-f3b9c11cac1f",
+        "title": "Ex 1",
+        "model": {
+          "version": "3.0.0",
+          "type": "ClassDiagram",
+          "size": {
+            "width": 936,
+            "height": 956
+          },
+          "interactive": {
+            "elements": {},
+            "relationships": {}
+          },
+          "elements": {
+            "06f752a4-8d1d-4b0a-a7c2-57314048f35e": {
+              "id": "06f752a4-8d1d-4b0a-a7c2-57314048f35e",
+              "name": "Cliente",
+              "type": "Class",
+              "owner": null,
+              "bounds": {
+                "x": 158,
+                "y": -458,
+                "width": 290,
+                "height": 190
+              },
+              "attributes": [
+                "540e6455-de99-4aea-aefc-4c60e816a671",
+                "7fd03cba-f6aa-4526-a5db-8b223da7ae9b",
+                "c9a219cb-687e-47e4-9fb0-4f4a3c1dc308"
+              ],
+              "methods": [
+                "7214b3cb-f1cb-48b2-8a84-3b1b1e8f9ab3",
+                "76a6445b-23c3-408d-81b2-de63668238e5"
+              ]
+            },
+            "540e6455-de99-4aea-aefc-4c60e816a671": {
+              "id": "540e6455-de99-4aea-aefc-4c60e816a671",
+              "name": "id_de_cliente",
+              "type": "ClassAttribute",
+              "owner": "06f752a4-8d1d-4b0a-a7c2-57314048f35e",
+              "bounds": {
+                "x": 158.5,
+                "y": -417.5,
+                "width": 289,
+                "height": 30
+              },
+              "code": "",
+              "visibility": "private",
+              "attributeType": "int",
+              "implementationType": "none",
+              "stateMachineId": "",
+              "quantumCircuitId": "",
+              "isOptional": false,
+              "isDerived": false,
+              "isId": false,
+              "isExternalId": false
+            },
+            "7fd03cba-f6aa-4526-a5db-8b223da7ae9b": {
+              "id": "7fd03cba-f6aa-4526-a5db-8b223da7ae9b",
+              "name": "nombre_cliente",
+              "type": "ClassAttribute",
+              "owner": "06f752a4-8d1d-4b0a-a7c2-57314048f35e",
+              "bounds": {
+                "x": 158.5,
+                "y": -387.5,
+                "width": 289,
+                "height": 30
+              },
+              "code": "",
+              "visibility": "public",
+              "attributeType": "str",
+              "implementationType": "none",
+              "stateMachineId": "",
+              "quantumCircuitId": "",
+              "isOptional": false,
+              "isDerived": false,
+              "isId": false,
+              "isExternalId": false
+            },
+            "c9a219cb-687e-47e4-9fb0-4f4a3c1dc308": {
+              "id": "c9a219cb-687e-47e4-9fb0-4f4a3c1dc308",
+              "name": "numero_cuenta",
+              "type": "ClassAttribute",
+              "owner": "06f752a4-8d1d-4b0a-a7c2-57314048f35e",
+              "bounds": {
+                "x": 158.5,
+                "y": -357.5,
+                "width": 289,
+                "height": 30
+              },
+              "code": "",
+              "visibility": "private",
+              "attributeType": "str",
+              "implementationType": "none",
+              "stateMachineId": "",
+              "quantumCircuitId": "",
+              "isOptional": false,
+              "isDerived": false,
+              "isId": false,
+              "isExternalId": false
+            },
+            "7214b3cb-f1cb-48b2-8a84-3b1b1e8f9ab3": {
+              "id": "7214b3cb-f1cb-48b2-8a84-3b1b1e8f9ab3",
+              "name": "+ insetar_tarjeta(param: void): bool",
+              "type": "ClassMethod",
+              "owner": "06f752a4-8d1d-4b0a-a7c2-57314048f35e",
+              "bounds": {
+                "x": 158.5,
+                "y": -327.5,
+                "width": 289,
+                "height": 30
+              },
+              "code": "",
+              "visibility": "public",
+              "attributeType": "str",
+              "implementationType": "none",
+              "stateMachineId": "",
+              "quantumCircuitId": "",
+              "isOptional": false,
+              "isDerived": false,
+              "isId": false,
+              "isExternalId": false
+            },
+            "76a6445b-23c3-408d-81b2-de63668238e5": {
+              "id": "76a6445b-23c3-408d-81b2-de63668238e5",
+              "name": "+ introducir_pin(param: int): bool",
+              "type": "ClassMethod",
+              "owner": "06f752a4-8d1d-4b0a-a7c2-57314048f35e",
+              "bounds": {
+                "x": 158.5,
+                "y": -297.5,
+                "width": 289,
+                "height": 30
+              },
+              "code": "",
+              "visibility": "public",
+              "attributeType": "str",
+              "implementationType": "none",
+              "stateMachineId": "",
+              "quantumCircuitId": "",
+              "isOptional": false,
+              "isDerived": false,
+              "isId": false,
+              "isExternalId": false
+            },
+            "9f0fc456-9c62-4582-851b-dc8421c118d9": {
+              "id": "9f0fc456-9c62-4582-851b-dc8421c118d9",
+              "name": "Cuenta",
+              "type": "Class",
+              "owner": null,
+              "bounds": {
+                "x": -432,
+                "y": -452,
+                "width": 300,
+                "height": 190
+              },
+              "attributes": [
+                "b64727a5-96bc-4f4f-976c-30b5bd281fda",
+                "afd2cf03-c1b2-46bd-b17f-92c676923170",
+                "3b5d72e1-102a-41a9-b920-98a60276b85c"
+              ],
+              "methods": [
+                "99ed23be-e486-40bc-bbca-32e6c3905651",
+                "23010f0e-27d2-41cf-acd2-d4421c28d417"
+              ]
+            },
+            "b64727a5-96bc-4f4f-976c-30b5bd281fda": {
+              "id": "b64727a5-96bc-4f4f-976c-30b5bd281fda",
+              "name": "numero_cuenta",
+              "type": "ClassAttribute",
+              "owner": "9f0fc456-9c62-4582-851b-dc8421c118d9",
+              "bounds": {
+                "x": -431.5,
+                "y": -411.5,
+                "width": 299,
+                "height": 30
+              },
+              "code": "",
+              "visibility": "public",
+              "attributeType": "str",
+              "implementationType": "none",
+              "stateMachineId": "",
+              "quantumCircuitId": "",
+              "isOptional": false,
+              "isDerived": false,
+              "isId": false,
+              "isExternalId": false
+            },
+            "afd2cf03-c1b2-46bd-b17f-92c676923170": {
+              "id": "afd2cf03-c1b2-46bd-b17f-92c676923170",
+              "name": "saldo",
+              "type": "ClassAttribute",
+              "owner": "9f0fc456-9c62-4582-851b-dc8421c118d9",
+              "bounds": {
+                "x": -431.5,
+                "y": -381.5,
+                "width": 299,
+                "height": 30
+              },
+              "code": "",
+              "visibility": "public",
+              "attributeType": "float",
+              "implementationType": "none",
+              "stateMachineId": "",
+              "quantumCircuitId": "",
+              "isOptional": false,
+              "isDerived": false,
+              "isId": false,
+              "isExternalId": false
+            },
+            "3b5d72e1-102a-41a9-b920-98a60276b85c": {
+              "id": "3b5d72e1-102a-41a9-b920-98a60276b85c",
+              "name": "activa",
+              "type": "ClassAttribute",
+              "owner": "9f0fc456-9c62-4582-851b-dc8421c118d9",
+              "bounds": {
+                "x": -431.5,
+                "y": -351.5,
+                "width": 299,
+                "height": 30
+              },
+              "code": "",
+              "visibility": "public",
+              "attributeType": "bool",
+              "implementationType": "none",
+              "stateMachineId": "",
+              "quantumCircuitId": "",
+              "isOptional": false,
+              "isDerived": false,
+              "isId": false,
+              "isExternalId": false
+            },
+            "99ed23be-e486-40bc-bbca-32e6c3905651": {
+              "id": "99ed23be-e486-40bc-bbca-32e6c3905651",
+              "name": "+ retirar_efectivo(param: int): int",
+              "type": "ClassMethod",
+              "owner": "9f0fc456-9c62-4582-851b-dc8421c118d9",
+              "bounds": {
+                "x": -431.5,
+                "y": -321.5,
+                "width": 299,
+                "height": 30
+              },
+              "code": "",
+              "visibility": "public",
+              "attributeType": "str",
+              "implementationType": "none",
+              "stateMachineId": "",
+              "quantumCircuitId": "",
+              "isOptional": false,
+              "isDerived": false,
+              "isId": false,
+              "isExternalId": false
+            },
+            "23010f0e-27d2-41cf-acd2-d4421c28d417": {
+              "id": "23010f0e-27d2-41cf-acd2-d4421c28d417",
+              "name": "+ comprobar_saldo(param: bool): float",
+              "type": "ClassMethod",
+              "owner": "9f0fc456-9c62-4582-851b-dc8421c118d9",
+              "bounds": {
+                "x": -431.5,
+                "y": -291.5,
+                "width": 299,
+                "height": 30
+              },
+              "code": "",
+              "visibility": "public",
+              "attributeType": "str",
+              "implementationType": "none",
+              "stateMachineId": "",
+              "quantumCircuitId": "",
+              "isOptional": false,
+              "isDerived": false,
+              "isId": false,
+              "isExternalId": false
+            },
+            "cbb7af54-f8ca-4b0f-b708-8862722b53da": {
+              "id": "cbb7af54-f8ca-4b0f-b708-8862722b53da",
+              "name": "CajeroATM",
+              "type": "Class",
+              "owner": null,
+              "bounds": {
+                "x": -419,
+                "y": -23,
+                "width": 280,
+                "height": 220
+              },
+              "attributes": [
+                "f95044f3-847f-4fd2-afd3-b3547eb4ca59"
+              ],
+              "methods": [
+                "e21e93ec-cb4a-42ab-92e7-865cb3e74ca4",
+                "2db92cc7-a8ae-4deb-b113-22ed4fac90fd",
+                "0cd0a526-3b36-48cf-9d3f-c7056233c8e2",
+                "1a6d1af6-88d4-46e3-bb42-e4f03f47b621",
+                "5ccd6159-74a5-4311-8a37-b9038332670f"
+              ]
+            },
+            "f95044f3-847f-4fd2-afd3-b3547eb4ca59": {
+              "id": "f95044f3-847f-4fd2-afd3-b3547eb4ca59",
+              "name": "id_cajero",
+              "type": "ClassAttribute",
+              "owner": "cbb7af54-f8ca-4b0f-b708-8862722b53da",
+              "bounds": {
+                "x": -418.5,
+                "y": 17.5,
+                "width": 279,
+                "height": 30
+              },
+              "code": "",
+              "visibility": "private",
+              "attributeType": "int",
+              "implementationType": "none",
+              "stateMachineId": "",
+              "quantumCircuitId": "",
+              "isOptional": false,
+              "isDerived": false,
+              "isId": false,
+              "isExternalId": false
+            },
+            "e21e93ec-cb4a-42ab-92e7-865cb3e74ca4": {
+              "id": "e21e93ec-cb4a-42ab-92e7-865cb3e74ca4",
+              "name": "+ encender(): void",
+              "type": "ClassMethod",
+              "owner": "cbb7af54-f8ca-4b0f-b708-8862722b53da",
+              "bounds": {
+                "x": -418.5,
+                "y": 47.5,
+                "width": 279,
+                "height": 30
+              },
+              "code": "",
+              "visibility": "public",
+              "attributeType": "str",
+              "implementationType": "none",
+              "stateMachineId": "",
+              "quantumCircuitId": "",
+              "isOptional": false,
+              "isDerived": false,
+              "isId": false,
+              "isExternalId": false
+            },
+            "2db92cc7-a8ae-4deb-b113-22ed4fac90fd": {
+              "id": "2db92cc7-a8ae-4deb-b113-22ed4fac90fd",
+              "name": "+ apagar(): void",
+              "type": "ClassMethod",
+              "owner": "cbb7af54-f8ca-4b0f-b708-8862722b53da",
+              "bounds": {
+                "x": -418.5,
+                "y": 77.5,
+                "width": 279,
+                "height": 30
+              },
+              "code": "",
+              "visibility": "public",
+              "attributeType": "str",
+              "implementationType": "none",
+              "stateMachineId": "",
+              "quantumCircuitId": "",
+              "isOptional": false,
+              "isDerived": false,
+              "isId": false,
+              "isExternalId": false
+            },
+            "0cd0a526-3b36-48cf-9d3f-c7056233c8e2": {
+              "id": "0cd0a526-3b36-48cf-9d3f-c7056233c8e2",
+              "name": "+ mostrar_menu(): void",
+              "type": "ClassMethod",
+              "owner": "cbb7af54-f8ca-4b0f-b708-8862722b53da",
+              "bounds": {
+                "x": -418.5,
+                "y": 107.5,
+                "width": 279,
+                "height": 30
+              },
+              "code": "",
+              "visibility": "public",
+              "attributeType": "str",
+              "implementationType": "none",
+              "stateMachineId": "",
+              "quantumCircuitId": "",
+              "isOptional": false,
+              "isDerived": false,
+              "isId": false,
+              "isExternalId": false
+            },
+            "1a6d1af6-88d4-46e3-bb42-e4f03f47b621": {
+              "id": "1a6d1af6-88d4-46e3-bb42-e4f03f47b621",
+              "name": "+ validar_tarjeta(param: str):bool",
+              "type": "ClassMethod",
+              "owner": "cbb7af54-f8ca-4b0f-b708-8862722b53da",
+              "bounds": {
+                "x": -418.5,
+                "y": 137.5,
+                "width": 279,
+                "height": 30
+              },
+              "code": "",
+              "visibility": "public",
+              "attributeType": "str",
+              "implementationType": "none",
+              "stateMachineId": "",
+              "quantumCircuitId": "",
+              "isOptional": false,
+              "isDerived": false,
+              "isId": false,
+              "isExternalId": false
+            },
+            "5ccd6159-74a5-4311-8a37-b9038332670f": {
+              "id": "5ccd6159-74a5-4311-8a37-b9038332670f",
+              "name": "+ cancelar_oper(): void",
+              "type": "ClassMethod",
+              "owner": "cbb7af54-f8ca-4b0f-b708-8862722b53da",
+              "bounds": {
+                "x": -418.5,
+                "y": 167.5,
+                "width": 279,
+                "height": 30
+              },
+              "code": "",
+              "visibility": "public",
+              "attributeType": "str",
+              "implementationType": "none",
+              "stateMachineId": "",
+              "quantumCircuitId": "",
+              "isOptional": false,
+              "isDerived": false,
+              "isId": false,
+              "isExternalId": false
+            }
+          },
+          "relationships": {
+            "03d0679f-7725-45e1-baa1-adc083fee249": {
+              "id": "03d0679f-7725-45e1-baa1-adc083fee249",
+              "name": "",
+              "type": "ClassUnidirectional",
+              "owner": null,
+              "bounds": {
+                "x": -284,
+                "y": -262,
+                "width": 35.289039611816406,
+                "height": 239
+              },
+              "path": [
+                {
+                  "x": 5,
+                  "y": 0
+                },
+                {
+                  "x": 5,
+                  "y": 239
+                }
+              ],
+              "source": {
+                "direction": "Down",
+                "element": "9f0fc456-9c62-4582-851b-dc8421c118d9",
+                "multiplicity": "1",
+                "role": ""
+              },
+              "target": {
+                "direction": "Up",
+                "element": "cbb7af54-f8ca-4b0f-b708-8862722b53da",
+                "multiplicity": "1..*",
+                "role": ""
+              },
+              "isManuallyLayouted": false
+            },
+            "2b5abc43-34e5-4f76-b2f8-713ff00b2729": {
+              "id": "2b5abc43-34e5-4f76-b2f8-713ff00b2729",
+              "name": "",
+              "type": "ClassUnidirectional",
+              "owner": null,
+              "bounds": {
+                "x": -132,
+                "y": -370,
+                "width": 290,
+                "height": 49.75
+              },
+              "path": [
+                {
+                  "x": 290,
+                  "y": 10
+                },
+                {
+                  "x": 0,
+                  "y": 10
+                }
+              ],
+              "source": {
+                "direction": "Left",
+                "element": "06f752a4-8d1d-4b0a-a7c2-57314048f35e",
+                "multiplicity": "1",
+                "role": ""
+              },
+              "target": {
+                "direction": "Right",
+                "element": "9f0fc456-9c62-4582-851b-dc8421c118d9",
+                "multiplicity": "1..*",
+                "role": ""
+              },
+              "isManuallyLayouted": false
+            },
+            "6d1d90c5-d930-4837-a0a8-4a6349e93de8": {
+              "id": "6d1d90c5-d930-4837-a0a8-4a6349e93de8",
+              "name": "",
+              "type": "ClassBidirectional",
+              "owner": null,
+              "bounds": {
+                "x": -139,
+                "y": -268,
+                "width": 447,
+                "height": 376
+              },
+              "path": [
+                {
+                  "x": 0,
+                  "y": 355
+                },
+                {
+                  "x": 442,
+                  "y": 355
+                },
+                {
+                  "x": 442,
+                  "y": 0
+                }
+              ],
+              "source": {
+                "direction": "Right",
+                "element": "cbb7af54-f8ca-4b0f-b708-8862722b53da",
+                "multiplicity": "",
+                "role": ""
+              },
+              "target": {
+                "direction": "Down",
+                "element": "06f752a4-8d1d-4b0a-a7c2-57314048f35e",
+                "multiplicity": "",
+                "role": ""
+              },
+              "isManuallyLayouted": false
+            }
+          },
+          "assessments": {}
+        },
+        "lastUpdate": "2026-04-26T01:13:31.816Z"
+      },
+      {
+        "id": "66430ce8-d8b2-4115-85d0-c5d41169d32a",
+        "title": "Ex 2",
+        "model": {
+          "version": "3.0.0",
+          "type": "ClassDiagram",
+          "size": {
+            "width": 1202,
+            "height": 880
+          },
+          "interactive": {
+            "elements": {},
+            "relationships": {}
+          },
+          "elements": {
+            "ae8f5caa-0cde-4afa-af4c-390b50e7f8a5": {
+              "id": "ae8f5caa-0cde-4afa-af4c-390b50e7f8a5",
+              "name": "Organism",
+              "type": "Class",
+              "owner": null,
+              "bounds": {
+                "x": -220,
+                "y": -420,
+                "width": 160,
+                "height": 100
+              },
+              "attributes": [
+                "b91d1844-3191-4768-ba02-41fda57ce04d"
+              ],
+              "methods": [
+                "9e02967a-c23e-4bf8-9713-ac6cd194bc91"
+              ]
+            },
+            "b91d1844-3191-4768-ba02-41fda57ce04d": {
+              "id": "b91d1844-3191-4768-ba02-41fda57ce04d",
+              "name": "edad",
+              "type": "ClassAttribute",
+              "owner": "ae8f5caa-0cde-4afa-af4c-390b50e7f8a5",
+              "bounds": {
+                "x": -219.5,
+                "y": -379.5,
+                "width": 159,
+                "height": 30
+              },
+              "code": "",
+              "visibility": "public",
+              "attributeType": "timedelta",
+              "implementationType": "none",
+              "stateMachineId": "",
+              "quantumCircuitId": "",
+              "isOptional": false,
+              "isDerived": false,
+              "isId": false,
+              "isExternalId": false
+            },
+            "9e02967a-c23e-4bf8-9713-ac6cd194bc91": {
+              "id": "9e02967a-c23e-4bf8-9713-ac6cd194bc91",
+              "name": "+ perder_hojas()",
+              "type": "ClassMethod",
+              "owner": "ae8f5caa-0cde-4afa-af4c-390b50e7f8a5",
+              "bounds": {
+                "x": -219.5,
+                "y": -349.5,
+                "width": 159,
+                "height": 30
+              },
+              "code": "",
+              "visibility": "public",
+              "attributeType": "str",
+              "implementationType": "none",
+              "stateMachineId": "",
+              "quantumCircuitId": "",
+              "isOptional": false,
+              "isDerived": false,
+              "isId": false,
+              "isExternalId": false
+            },
+            "8d9e90ca-7e80-4e46-9aec-7f890593c289": {
+              "id": "8d9e90ca-7e80-4e46-9aec-7f890593c289",
+              "name": "Animal",
+              "type": "Class",
+              "owner": null,
+              "bounds": {
+                "x": -440,
+                "y": -230,
+                "width": 160,
+                "height": 160
+              },
+              "attributes": [
+                "52fb58e3-7d0e-4e4e-9eb7-7717cd603055"
+              ],
+              "methods": [
+                "ce1f8c2b-f080-4aca-822c-b81c2d8bb527",
+                "6b393166-80ac-417c-b79c-93b5478672ac",
+                "3dbabf1c-547e-40a0-8ffb-b616c239c495"
+              ]
+            },
+            "52fb58e3-7d0e-4e4e-9eb7-7717cd603055": {
+              "id": "52fb58e3-7d0e-4e4e-9eb7-7717cd603055",
+              "name": "sexo",
+              "type": "ClassAttribute",
+              "owner": "8d9e90ca-7e80-4e46-9aec-7f890593c289",
+              "bounds": {
+                "x": -439.5,
+                "y": -189.5,
+                "width": 159,
+                "height": 30
+              },
+              "code": "",
+              "visibility": "public",
+              "attributeType": "str",
+              "implementationType": "none",
+              "stateMachineId": "",
+              "quantumCircuitId": "",
+              "isOptional": false,
+              "isDerived": false,
+              "isId": false,
+              "isExternalId": false
+            },
+            "ce1f8c2b-f080-4aca-822c-b81c2d8bb527": {
+              "id": "ce1f8c2b-f080-4aca-822c-b81c2d8bb527",
+              "name": "+ moverse()",
+              "type": "ClassMethod",
+              "owner": "8d9e90ca-7e80-4e46-9aec-7f890593c289",
+              "bounds": {
+                "x": -439.5,
+                "y": -159.5,
+                "width": 159,
+                "height": 30
+              },
+              "code": "",
+              "visibility": "public",
+              "attributeType": "str",
+              "implementationType": "none",
+              "stateMachineId": "",
+              "quantumCircuitId": "",
+              "isOptional": false,
+              "isDerived": false,
+              "isId": false,
+              "isExternalId": false
+            },
+            "6b393166-80ac-417c-b79c-93b5478672ac": {
+              "id": "6b393166-80ac-417c-b79c-93b5478672ac",
+              "name": "+ alimentarse()",
+              "type": "ClassMethod",
+              "owner": "8d9e90ca-7e80-4e46-9aec-7f890593c289",
+              "bounds": {
+                "x": -439.5,
+                "y": -129.5,
+                "width": 159,
+                "height": 30
+              },
+              "code": "",
+              "visibility": "public",
+              "attributeType": "str",
+              "implementationType": "none",
+              "stateMachineId": "",
+              "quantumCircuitId": "",
+              "isOptional": false,
+              "isDerived": false,
+              "isId": false,
+              "isExternalId": false
+            },
+            "3dbabf1c-547e-40a0-8ffb-b616c239c495": {
+              "id": "3dbabf1c-547e-40a0-8ffb-b616c239c495",
+              "name": "+ dormir()",
+              "type": "ClassMethod",
+              "owner": "8d9e90ca-7e80-4e46-9aec-7f890593c289",
+              "bounds": {
+                "x": -439.5,
+                "y": -99.5,
+                "width": 159,
+                "height": 30
+              },
+              "code": "",
+              "visibility": "public",
+              "attributeType": "str",
+              "implementationType": "none",
+              "stateMachineId": "",
+              "quantumCircuitId": "",
+              "isOptional": false,
+              "isDerived": false,
+              "isId": false,
+              "isExternalId": false
+            },
+            "f9c8d5f4-acf0-46df-87f6-3ef13b7ef6f7": {
+              "id": "f9c8d5f4-acf0-46df-87f6-3ef13b7ef6f7",
+              "name": "Plant",
+              "type": "Class",
+              "owner": null,
+              "bounds": {
+                "x": 0,
+                "y": -230,
+                "width": 160,
+                "height": 130
+              },
+              "attributes": [
+                "84066423-ab95-4587-b682-94bf820e06b5"
+              ],
+              "methods": [
+                "cc0a1c4c-08a7-43fc-ac55-5f4b16c30967",
+                "560379f5-8e9a-4acc-b604-60dc6cb6a33f"
+              ]
+            },
+            "84066423-ab95-4587-b682-94bf820e06b5": {
+              "id": "84066423-ab95-4587-b682-94bf820e06b5",
+              "name": "comestible",
+              "type": "ClassAttribute",
+              "owner": "f9c8d5f4-acf0-46df-87f6-3ef13b7ef6f7",
+              "bounds": {
+                "x": 0.5,
+                "y": -189.5,
+                "width": 159,
+                "height": 30
+              },
+              "code": "",
+              "visibility": "public",
+              "attributeType": "bool",
+              "implementationType": "none",
+              "stateMachineId": "",
+              "quantumCircuitId": "",
+              "isOptional": false,
+              "isDerived": false,
+              "isId": false,
+              "isExternalId": false
+            },
+            "cc0a1c4c-08a7-43fc-ac55-5f4b16c30967": {
+              "id": "cc0a1c4c-08a7-43fc-ac55-5f4b16c30967",
+              "name": "+ marchitar()",
+              "type": "ClassMethod",
+              "owner": "f9c8d5f4-acf0-46df-87f6-3ef13b7ef6f7",
+              "bounds": {
+                "x": 0.5,
+                "y": -159.5,
+                "width": 159,
+                "height": 30
+              },
+              "code": "",
+              "visibility": "public",
+              "attributeType": "str",
+              "implementationType": "none",
+              "stateMachineId": "",
+              "quantumCircuitId": "",
+              "isOptional": false,
+              "isDerived": false,
+              "isId": false,
+              "isExternalId": false
+            },
+            "560379f5-8e9a-4acc-b604-60dc6cb6a33f": {
+              "id": "560379f5-8e9a-4acc-b604-60dc6cb6a33f",
+              "name": "+ crecer()",
+              "type": "ClassMethod",
+              "owner": "f9c8d5f4-acf0-46df-87f6-3ef13b7ef6f7",
+              "bounds": {
+                "x": 0.5,
+                "y": -129.5,
+                "width": 159,
+                "height": 30
+              },
+              "code": "",
+              "visibility": "public",
+              "attributeType": "str",
+              "implementationType": "none",
+              "stateMachineId": "",
+              "quantumCircuitId": "",
+              "isOptional": false,
+              "isDerived": false,
+              "isId": false,
+              "isExternalId": false
+            },
+            "6c26ded5-aa9f-4185-8745-78fe08a0eddd": {
+              "id": "6c26ded5-aa9f-4185-8745-78fe08a0eddd",
+              "name": "Dog",
+              "type": "Class",
+              "owner": null,
+              "bounds": {
+                "x": -581,
+                "y": 43,
+                "width": 160,
+                "height": 130
+              },
+              "attributes": [
+                "979c97f6-3cba-4aad-a896-01a40f6e02cf"
+              ],
+              "methods": [
+                "1d2c00d9-8e7d-4ffb-9a8a-12ffa7864208",
+                "1dc2ee4e-7ec0-49c5-9b28-6079eb4b6e79"
+              ]
+            },
+            "979c97f6-3cba-4aad-a896-01a40f6e02cf": {
+              "id": "979c97f6-3cba-4aad-a896-01a40f6e02cf",
+              "name": "cola",
+              "type": "ClassAttribute",
+              "owner": "6c26ded5-aa9f-4185-8745-78fe08a0eddd",
+              "bounds": {
+                "x": -580.5,
+                "y": 83.5,
+                "width": 159,
+                "height": 30
+              },
+              "code": "",
+              "visibility": "public",
+              "attributeType": "str",
+              "implementationType": "none",
+              "stateMachineId": "",
+              "quantumCircuitId": "",
+              "isOptional": false,
+              "isDerived": false,
+              "isId": false,
+              "isExternalId": false
+            },
+            "1d2c00d9-8e7d-4ffb-9a8a-12ffa7864208": {
+              "id": "1d2c00d9-8e7d-4ffb-9a8a-12ffa7864208",
+              "name": "+ ladrar()",
+              "type": "ClassMethod",
+              "owner": "6c26ded5-aa9f-4185-8745-78fe08a0eddd",
+              "bounds": {
+                "x": -580.5,
+                "y": 113.5,
+                "width": 159,
+                "height": 30
+              },
+              "code": "",
+              "visibility": "public",
+              "attributeType": "str",
+              "implementationType": "none",
+              "stateMachineId": "",
+              "quantumCircuitId": "",
+              "isOptional": false,
+              "isDerived": false,
+              "isId": false,
+              "isExternalId": false
+            },
+            "1dc2ee4e-7ec0-49c5-9b28-6079eb4b6e79": {
+              "id": "1dc2ee4e-7ec0-49c5-9b28-6079eb4b6e79",
+              "name": "+ dar_pata()",
+              "type": "ClassMethod",
+              "owner": "6c26ded5-aa9f-4185-8745-78fe08a0eddd",
+              "bounds": {
+                "x": -580.5,
+                "y": 143.5,
+                "width": 159,
+                "height": 30
+              },
+              "code": "",
+              "visibility": "public",
+              "attributeType": "str",
+              "implementationType": "none",
+              "stateMachineId": "",
+              "quantumCircuitId": "",
+              "isOptional": false,
+              "isDerived": false,
+              "isId": false,
+              "isExternalId": false
+            },
+            "272940cc-0716-4895-b948-20ee67983aad": {
+              "id": "272940cc-0716-4895-b948-20ee67983aad",
+              "name": "Cat",
+              "type": "Class",
+              "owner": null,
+              "bounds": {
+                "x": -314,
+                "y": 45,
+                "width": 160,
+                "height": 130
+              },
+              "attributes": [
+                "9b97308c-2aaf-4a7d-aa39-0372bf934581"
+              ],
+              "methods": [
+                "4f9b2761-db70-4e02-a91a-aa3760775f6d",
+                "192582ee-f72a-44ca-ac5e-76ff5bb92bdc"
+              ]
+            },
+            "9b97308c-2aaf-4a7d-aa39-0372bf934581": {
+              "id": "9b97308c-2aaf-4a7d-aa39-0372bf934581",
+              "name": "garras",
+              "type": "ClassAttribute",
+              "owner": "272940cc-0716-4895-b948-20ee67983aad",
+              "bounds": {
+                "x": -313.5,
+                "y": 85.5,
+                "width": 159,
+                "height": 30
+              },
+              "code": "",
+              "visibility": "public",
+              "attributeType": "bool",
+              "implementationType": "none",
+              "stateMachineId": "",
+              "quantumCircuitId": "",
+              "isOptional": false,
+              "isDerived": false,
+              "isId": false,
+              "isExternalId": false
+            },
+            "4f9b2761-db70-4e02-a91a-aa3760775f6d": {
+              "id": "4f9b2761-db70-4e02-a91a-aa3760775f6d",
+              "name": "+ mullar()",
+              "type": "ClassMethod",
+              "owner": "272940cc-0716-4895-b948-20ee67983aad",
+              "bounds": {
+                "x": -313.5,
+                "y": 115.5,
+                "width": 159,
+                "height": 30
+              },
+              "code": "",
+              "visibility": "public",
+              "attributeType": "str",
+              "implementationType": "none",
+              "stateMachineId": "",
+              "quantumCircuitId": "",
+              "isOptional": false,
+              "isDerived": false,
+              "isId": false,
+              "isExternalId": false
+            },
+            "192582ee-f72a-44ca-ac5e-76ff5bb92bdc": {
+              "id": "192582ee-f72a-44ca-ac5e-76ff5bb92bdc",
+              "name": "+ ronronear()",
+              "type": "ClassMethod",
+              "owner": "272940cc-0716-4895-b948-20ee67983aad",
+              "bounds": {
+                "x": -313.5,
+                "y": 145.5,
+                "width": 159,
+                "height": 30
+              },
+              "code": "",
+              "visibility": "public",
+              "attributeType": "str",
+              "implementationType": "none",
+              "stateMachineId": "",
+              "quantumCircuitId": "",
+              "isOptional": false,
+              "isDerived": false,
+              "isId": false,
+              "isExternalId": false
+            },
+            "793e974a-c668-4ba8-af47-ca1ef20b2d61": {
+              "id": "793e974a-c668-4ba8-af47-ca1ef20b2d61",
+              "name": "Tree",
+              "type": "Class",
+              "owner": null,
+              "bounds": {
+                "x": -137,
+                "y": 45,
+                "width": 160,
+                "height": 100
+              },
+              "attributes": [
+                "e9fb51a4-2f72-467f-8350-16296735be77"
+              ],
+              "methods": [
+                "e99150cb-add6-47fd-b980-ae98df1fcb33"
+              ]
+            },
+            "e9fb51a4-2f72-467f-8350-16296735be77": {
+              "id": "e9fb51a4-2f72-467f-8350-16296735be77",
+              "name": "tipo",
+              "type": "ClassAttribute",
+              "owner": "793e974a-c668-4ba8-af47-ca1ef20b2d61",
+              "bounds": {
+                "x": -136.5,
+                "y": 85.5,
+                "width": 159,
+                "height": 30
+              },
+              "code": "",
+              "visibility": "public",
+              "attributeType": "str",
+              "implementationType": "none",
+              "stateMachineId": "",
+              "quantumCircuitId": "",
+              "isOptional": false,
+              "isDerived": false,
+              "isId": false,
+              "isExternalId": false
+            },
+            "e99150cb-add6-47fd-b980-ae98df1fcb33": {
+              "id": "e99150cb-add6-47fd-b980-ae98df1fcb33",
+              "name": "+ dar_fruto()",
+              "type": "ClassMethod",
+              "owner": "793e974a-c668-4ba8-af47-ca1ef20b2d61",
+              "bounds": {
+                "x": -136.5,
+                "y": 115.5,
+                "width": 159,
+                "height": 30
+              },
+              "code": "",
+              "visibility": "public",
+              "attributeType": "str",
+              "implementationType": "none",
+              "stateMachineId": "",
+              "quantumCircuitId": "",
+              "isOptional": false,
+              "isDerived": false,
+              "isId": false,
+              "isExternalId": false
+            },
+            "1faa8dd5-76d2-437d-9477-968c6a679f91": {
+              "id": "1faa8dd5-76d2-437d-9477-968c6a679f91",
+              "name": "Plant",
+              "type": "Class",
+              "owner": null,
+              "bounds": {
+                "x": 133,
+                "y": 44,
+                "width": 160,
+                "height": 160
+              },
+              "attributes": [
+                "d4c15591-3902-457f-ac58-53790f1ea4f2",
+                "6d85c40a-748e-4ac3-84c7-9b54712aa191"
+              ],
+              "methods": [
+                "8d8882be-bc79-42c0-b90e-7710da7b9b90",
+                "c586bc17-8984-4e60-98a8-d3bf3ca15612"
+              ]
+            },
+            "d4c15591-3902-457f-ac58-53790f1ea4f2": {
+              "id": "d4c15591-3902-457f-ac58-53790f1ea4f2",
+              "name": "petalos",
+              "type": "ClassAttribute",
+              "owner": "1faa8dd5-76d2-437d-9477-968c6a679f91",
+              "bounds": {
+                "x": 133.5,
+                "y": 84.5,
+                "width": 159,
+                "height": 30
+              },
+              "code": "",
+              "visibility": "public",
+              "attributeType": "int",
+              "implementationType": "none",
+              "stateMachineId": "",
+              "quantumCircuitId": "",
+              "isOptional": false,
+              "isDerived": false,
+              "isId": false,
+              "isExternalId": false
+            },
+            "6d85c40a-748e-4ac3-84c7-9b54712aa191": {
+              "id": "6d85c40a-748e-4ac3-84c7-9b54712aa191",
+              "name": "aroma",
+              "type": "ClassAttribute",
+              "owner": "1faa8dd5-76d2-437d-9477-968c6a679f91",
+              "bounds": {
+                "x": 133.5,
+                "y": 114.5,
+                "width": 159,
+                "height": 30
+              },
+              "code": "",
+              "visibility": "public",
+              "attributeType": "str",
+              "implementationType": "none",
+              "stateMachineId": "",
+              "quantumCircuitId": "",
+              "isOptional": false,
+              "isDerived": false,
+              "isId": false,
+              "isExternalId": false
+            },
+            "8d8882be-bc79-42c0-b90e-7710da7b9b90": {
+              "id": "8d8882be-bc79-42c0-b90e-7710da7b9b90",
+              "name": "+ florecer()",
+              "type": "ClassMethod",
+              "owner": "1faa8dd5-76d2-437d-9477-968c6a679f91",
+              "bounds": {
+                "x": 133.5,
+                "y": 144.5,
+                "width": 159,
+                "height": 30
+              },
+              "code": "",
+              "visibility": "public",
+              "attributeType": "str",
+              "implementationType": "none",
+              "stateMachineId": "",
+              "quantumCircuitId": "",
+              "isOptional": false,
+              "isDerived": false,
+              "isId": false,
+              "isExternalId": false
+            },
+            "c586bc17-8984-4e60-98a8-d3bf3ca15612": {
+              "id": "c586bc17-8984-4e60-98a8-d3bf3ca15612",
+              "name": "+ marchitar()",
+              "type": "ClassMethod",
+              "owner": "1faa8dd5-76d2-437d-9477-968c6a679f91",
+              "bounds": {
+                "x": 133.5,
+                "y": 174.5,
+                "width": 159,
+                "height": 30
+              },
+              "code": "",
+              "visibility": "public",
+              "attributeType": "str",
+              "implementationType": "none",
+              "stateMachineId": "",
+              "quantumCircuitId": "",
+              "isOptional": false,
+              "isDerived": false,
+              "isId": false,
+              "isExternalId": false
+            }
+          },
+          "relationships": {
+            "8719c9b5-8e82-4675-898a-5ca2f4a4eb82": {
+              "id": "8719c9b5-8e82-4675-898a-5ca2f4a4eb82",
+              "name": "",
+              "type": "ClassInheritance",
+              "owner": null,
+              "bounds": {
+                "x": -506,
+                "y": -70,
+                "width": 151,
+                "height": 113
+              },
+              "path": [
+                {
+                  "x": 5,
+                  "y": 113
+                },
+                {
+                  "x": 5,
+                  "y": 56.5
+                },
+                {
+                  "x": 146,
+                  "y": 56.5
+                },
+                {
+                  "x": 146,
+                  "y": 0
+                }
+              ],
+              "source": {
+                "direction": "Up",
+                "element": "6c26ded5-aa9f-4185-8745-78fe08a0eddd",
+                "multiplicity": "",
+                "role": ""
+              },
+              "target": {
+                "direction": "Down",
+                "element": "8d9e90ca-7e80-4e46-9aec-7f890593c289",
+                "multiplicity": "",
+                "role": ""
+              },
+              "isManuallyLayouted": false
+            },
+            "bb845ee7-a4a5-4e03-8470-0974a300a431": {
+              "id": "bb845ee7-a4a5-4e03-8470-0974a300a431",
+              "name": "",
+              "type": "ClassInheritance",
+              "owner": null,
+              "bounds": {
+                "x": -365,
+                "y": -70,
+                "width": 136,
+                "height": 115
+              },
+              "path": [
+                {
+                  "x": 131,
+                  "y": 115
+                },
+                {
+                  "x": 131,
+                  "y": 57.5
+                },
+                {
+                  "x": 5,
+                  "y": 57.5
+                },
+                {
+                  "x": 5,
+                  "y": 0
+                }
+              ],
+              "source": {
+                "direction": "Up",
+                "element": "272940cc-0716-4895-b948-20ee67983aad",
+                "multiplicity": "",
+                "role": ""
+              },
+              "target": {
+                "direction": "Down",
+                "element": "8d9e90ca-7e80-4e46-9aec-7f890593c289",
+                "multiplicity": "",
+                "role": ""
+              },
+              "isManuallyLayouted": false
+            },
+            "407d4f9f-643c-4fd3-810e-b1354725742e": {
+              "id": "407d4f9f-643c-4fd3-810e-b1354725742e",
+              "name": "",
+              "type": "ClassInheritance",
+              "owner": null,
+              "bounds": {
+                "x": -365,
+                "y": -320,
+                "width": 230,
+                "height": 90
+              },
+              "path": [
+                {
+                  "x": 5,
+                  "y": 90
+                },
+                {
+                  "x": 5,
+                  "y": 45
+                },
+                {
+                  "x": 225,
+                  "y": 45
+                },
+                {
+                  "x": 225,
+                  "y": 0
+                }
+              ],
+              "source": {
+                "direction": "Up",
+                "element": "8d9e90ca-7e80-4e46-9aec-7f890593c289",
+                "multiplicity": "",
+                "role": ""
+              },
+              "target": {
+                "direction": "Down",
+                "element": "ae8f5caa-0cde-4afa-af4c-390b50e7f8a5",
+                "multiplicity": "",
+                "role": ""
+              },
+              "isManuallyLayouted": false
+            },
+            "80b48d94-36bd-4e20-9437-e9f07de5ba19": {
+              "id": "80b48d94-36bd-4e20-9437-e9f07de5ba19",
+              "name": "",
+              "type": "ClassInheritance",
+              "owner": null,
+              "bounds": {
+                "x": -145,
+                "y": -320,
+                "width": 230,
+                "height": 90
+              },
+              "path": [
+                {
+                  "x": 225,
+                  "y": 90
+                },
+                {
+                  "x": 225,
+                  "y": 45
+                },
+                {
+                  "x": 5,
+                  "y": 45
+                },
+                {
+                  "x": 5,
+                  "y": 0
+                }
+              ],
+              "source": {
+                "direction": "Up",
+                "element": "f9c8d5f4-acf0-46df-87f6-3ef13b7ef6f7",
+                "multiplicity": "",
+                "role": ""
+              },
+              "target": {
+                "direction": "Down",
+                "element": "ae8f5caa-0cde-4afa-af4c-390b50e7f8a5",
+                "multiplicity": "",
+                "role": ""
+              },
+              "isManuallyLayouted": false
+            },
+            "5ec88665-0a0d-4d71-9ea6-0e6c6132bb55": {
+              "id": "5ec88665-0a0d-4d71-9ea6-0e6c6132bb55",
+              "name": "",
+              "type": "ClassInheritance",
+              "owner": null,
+              "bounds": {
+                "x": -62,
+                "y": -100,
+                "width": 147,
+                "height": 145
+              },
+              "path": [
+                {
+                  "x": 5,
+                  "y": 145
+                },
+                {
+                  "x": 5,
+                  "y": 72.5
+                },
+                {
+                  "x": 142,
+                  "y": 72.5
+                },
+                {
+                  "x": 142,
+                  "y": 0
+                }
+              ],
+              "source": {
+                "direction": "Up",
+                "element": "793e974a-c668-4ba8-af47-ca1ef20b2d61",
+                "multiplicity": "",
+                "role": ""
+              },
+              "target": {
+                "direction": "Down",
+                "element": "f9c8d5f4-acf0-46df-87f6-3ef13b7ef6f7",
+                "multiplicity": "",
+                "role": ""
+              },
+              "isManuallyLayouted": false
+            },
+            "d7bdb8c9-017c-44e7-ae9c-d2c1f3fc49c8": {
+              "id": "d7bdb8c9-017c-44e7-ae9c-d2c1f3fc49c8",
+              "name": "",
+              "type": "ClassInheritance",
+              "owner": null,
+              "bounds": {
+                "x": 75,
+                "y": -100,
+                "width": 143,
+                "height": 144
+              },
+              "path": [
+                {
+                  "x": 138,
+                  "y": 144
+                },
+                {
+                  "x": 138,
+                  "y": 72
+                },
+                {
+                  "x": 5,
+                  "y": 72
+                },
+                {
+                  "x": 5,
+                  "y": 0
+                }
+              ],
+              "source": {
+                "direction": "Up",
+                "element": "1faa8dd5-76d2-437d-9477-968c6a679f91",
+                "multiplicity": "",
+                "role": ""
+              },
+              "target": {
+                "direction": "Down",
+                "element": "f9c8d5f4-acf0-46df-87f6-3ef13b7ef6f7",
+                "multiplicity": "",
+                "role": ""
+              },
+              "isManuallyLayouted": false
+            }
+          },
+          "assessments": {}
+        },
+        "lastUpdate": "2026-04-24T02:27:13.958Z"
+      },
+      {
+        "id": "d996ee94-dde3-43b3-a14e-09000d7d5006",
+        "title": "Ex 3",
+        "model": {
+          "version": "3.0.0",
+          "type": "ClassDiagram",
+          "size": {
+            "width": 930,
+            "height": 1078
+          },
+          "interactive": {
+            "elements": {},
+            "relationships": {}
+          },
+          "elements": {
+            "dfe3e910-a74e-43ea-914c-85e2af261abe": {
+              "id": "dfe3e910-a74e-43ea-914c-85e2af261abe",
+              "name": "Cliente",
+              "type": "Class",
+              "owner": null,
+              "bounds": {
+                "x": -445,
+                "y": -146,
+                "width": 240,
+                "height": 220
+              },
+              "attributes": [
+                "9861c305-d3c0-4867-8312-62db4c5f5b1a",
+                "08c4782a-346b-4723-a346-0372cc53b401",
+                "43c59b2a-a2eb-4861-8f98-4b2d16e86de6",
+                "675d7a7c-0c8e-4e49-b5bd-877c519c2e25"
+              ],
+              "methods": [
+                "ff3f1fb1-14c1-4009-9580-eb51316a2e6a",
+                "6b9404ee-e3a5-46cd-9485-0cd58b158a56"
+              ]
+            },
+            "9861c305-d3c0-4867-8312-62db4c5f5b1a": {
+              "id": "9861c305-d3c0-4867-8312-62db4c5f5b1a",
+              "name": "id_cliente",
+              "type": "ClassAttribute",
+              "owner": "dfe3e910-a74e-43ea-914c-85e2af261abe",
+              "bounds": {
+                "x": -444.5,
+                "y": -105.5,
+                "width": 239,
+                "height": 30
+              },
+              "code": "",
+              "visibility": "private",
+              "attributeType": "int",
+              "implementationType": "none",
+              "stateMachineId": "",
+              "quantumCircuitId": "",
+              "isOptional": false,
+              "isDerived": false,
+              "isId": false,
+              "isExternalId": false
+            },
+            "08c4782a-346b-4723-a346-0372cc53b401": {
+              "id": "08c4782a-346b-4723-a346-0372cc53b401",
+              "name": "nombre",
+              "type": "ClassAttribute",
+              "owner": "dfe3e910-a74e-43ea-914c-85e2af261abe",
+              "bounds": {
+                "x": -444.5,
+                "y": -75.5,
+                "width": 239,
+                "height": 30
+              },
+              "code": "",
+              "visibility": "public",
+              "attributeType": "str",
+              "implementationType": "none",
+              "stateMachineId": "",
+              "quantumCircuitId": "",
+              "isOptional": false,
+              "isDerived": false,
+              "isId": false,
+              "isExternalId": false
+            },
+            "43c59b2a-a2eb-4861-8f98-4b2d16e86de6": {
+              "id": "43c59b2a-a2eb-4861-8f98-4b2d16e86de6",
+              "name": "celular",
+              "type": "ClassAttribute",
+              "owner": "dfe3e910-a74e-43ea-914c-85e2af261abe",
+              "bounds": {
+                "x": -444.5,
+                "y": -45.5,
+                "width": 239,
+                "height": 30
+              },
+              "code": "",
+              "visibility": "public",
+              "attributeType": "str",
+              "implementationType": "none",
+              "stateMachineId": "",
+              "quantumCircuitId": "",
+              "isOptional": false,
+              "isDerived": false,
+              "isId": false,
+              "isExternalId": false
+            },
+            "675d7a7c-0c8e-4e49-b5bd-877c519c2e25": {
+              "id": "675d7a7c-0c8e-4e49-b5bd-877c519c2e25",
+              "name": "correo",
+              "type": "ClassAttribute",
+              "owner": "dfe3e910-a74e-43ea-914c-85e2af261abe",
+              "bounds": {
+                "x": -444.5,
+                "y": -15.5,
+                "width": 239,
+                "height": 30
+              },
+              "code": "",
+              "visibility": "public",
+              "attributeType": "str",
+              "implementationType": "none",
+              "stateMachineId": "",
+              "quantumCircuitId": "",
+              "isOptional": false,
+              "isDerived": false,
+              "isId": false,
+              "isExternalId": false
+            },
+            "ff3f1fb1-14c1-4009-9580-eb51316a2e6a": {
+              "id": "ff3f1fb1-14c1-4009-9580-eb51316a2e6a",
+              "name": "+ registrar(): void",
+              "type": "ClassMethod",
+              "owner": "dfe3e910-a74e-43ea-914c-85e2af261abe",
+              "bounds": {
+                "x": -444.5,
+                "y": 14.5,
+                "width": 239,
+                "height": 30
+              },
+              "code": "",
+              "visibility": "public",
+              "attributeType": "str",
+              "implementationType": "none",
+              "stateMachineId": "",
+              "quantumCircuitId": "",
+              "isOptional": false,
+              "isDerived": false,
+              "isId": false,
+              "isExternalId": false
+            },
+            "6b9404ee-e3a5-46cd-9485-0cd58b158a56": {
+              "id": "6b9404ee-e3a5-46cd-9485-0cd58b158a56",
+              "name": "+ iniciar_sesion(): void",
+              "type": "ClassMethod",
+              "owner": "dfe3e910-a74e-43ea-914c-85e2af261abe",
+              "bounds": {
+                "x": -444.5,
+                "y": 44.5,
+                "width": 239,
+                "height": 30
+              },
+              "code": "",
+              "visibility": "public",
+              "attributeType": "str",
+              "implementationType": "none",
+              "stateMachineId": "",
+              "quantumCircuitId": "",
+              "isOptional": false,
+              "isDerived": false,
+              "isId": false,
+              "isExternalId": false
+            },
+            "13e5583a-df2e-47c6-bb8c-2f8b39cfb025": {
+              "id": "13e5583a-df2e-47c6-bb8c-2f8b39cfb025",
+              "name": "Producto",
+              "type": "Class",
+              "owner": null,
+              "bounds": {
+                "x": 35,
+                "y": -519,
+                "width": 280,
+                "height": 190
+              },
+              "attributes": [
+                "f453d51c-152d-43bd-ae6a-d63fc6d79592",
+                "d4268459-26ca-4ba9-97eb-3b26dd5d22b1",
+                "8440515d-6267-4e93-909a-1cd27d53bcaf"
+              ],
+              "methods": [
+                "ad577830-5ff8-4b56-bb33-e4592b165920",
+                "b48dc8cb-924c-41a8-9623-ba79f1c649fb"
+              ]
+            },
+            "f453d51c-152d-43bd-ae6a-d63fc6d79592": {
+              "id": "f453d51c-152d-43bd-ae6a-d63fc6d79592",
+              "name": "id_producto",
+              "type": "ClassAttribute",
+              "owner": "13e5583a-df2e-47c6-bb8c-2f8b39cfb025",
+              "bounds": {
+                "x": 35.5,
+                "y": -478.5,
+                "width": 279,
+                "height": 30
+              },
+              "code": "",
+              "visibility": "private",
+              "attributeType": "int",
+              "implementationType": "none",
+              "stateMachineId": "",
+              "quantumCircuitId": "",
+              "isOptional": false,
+              "isDerived": false,
+              "isId": false,
+              "isExternalId": false
+            },
+            "d4268459-26ca-4ba9-97eb-3b26dd5d22b1": {
+              "id": "d4268459-26ca-4ba9-97eb-3b26dd5d22b1",
+              "name": "nombre",
+              "type": "ClassAttribute",
+              "owner": "13e5583a-df2e-47c6-bb8c-2f8b39cfb025",
+              "bounds": {
+                "x": 35.5,
+                "y": -448.5,
+                "width": 279,
+                "height": 30
+              },
+              "code": "",
+              "visibility": "public",
+              "attributeType": "str",
+              "implementationType": "none",
+              "stateMachineId": "",
+              "quantumCircuitId": "",
+              "isOptional": false,
+              "isDerived": false,
+              "isId": false,
+              "isExternalId": false
+            },
+            "8440515d-6267-4e93-909a-1cd27d53bcaf": {
+              "id": "8440515d-6267-4e93-909a-1cd27d53bcaf",
+              "name": "precio",
+              "type": "ClassAttribute",
+              "owner": "13e5583a-df2e-47c6-bb8c-2f8b39cfb025",
+              "bounds": {
+                "x": 35.5,
+                "y": -418.5,
+                "width": 279,
+                "height": 30
+              },
+              "code": "",
+              "visibility": "public",
+              "attributeType": "float",
+              "implementationType": "none",
+              "stateMachineId": "",
+              "quantumCircuitId": "",
+              "isOptional": false,
+              "isDerived": false,
+              "isId": false,
+              "isExternalId": false
+            },
+            "ad577830-5ff8-4b56-bb33-e4592b165920": {
+              "id": "ad577830-5ff8-4b56-bb33-e4592b165920",
+              "name": "+ info(): str",
+              "type": "ClassMethod",
+              "owner": "13e5583a-df2e-47c6-bb8c-2f8b39cfb025",
+              "bounds": {
+                "x": 35.5,
+                "y": -388.5,
+                "width": 279,
+                "height": 30
+              },
+              "code": "",
+              "visibility": "public",
+              "attributeType": "str",
+              "implementationType": "none",
+              "stateMachineId": "",
+              "quantumCircuitId": "",
+              "isOptional": false,
+              "isDerived": false,
+              "isId": false,
+              "isExternalId": false
+            },
+            "b48dc8cb-924c-41a8-9623-ba79f1c649fb": {
+              "id": "b48dc8cb-924c-41a8-9623-ba79f1c649fb",
+              "name": "+ actualizar_stock(param: int): void",
+              "type": "ClassMethod",
+              "owner": "13e5583a-df2e-47c6-bb8c-2f8b39cfb025",
+              "bounds": {
+                "x": 35.5,
+                "y": -358.5,
+                "width": 279,
+                "height": 30
+              },
+              "code": "",
+              "visibility": "public",
+              "attributeType": "str",
+              "implementationType": "none",
+              "stateMachineId": "",
+              "quantumCircuitId": "",
+              "isOptional": false,
+              "isDerived": false,
+              "isId": false,
+              "isExternalId": false
+            },
+            "718c8910-dfb4-40a7-8d6f-015d3b4bd554": {
+              "id": "718c8910-dfb4-40a7-8d6f-015d3b4bd554",
+              "name": "Pedido",
+              "type": "Class",
+              "owner": null,
+              "bounds": {
+                "x": 33,
+                "y": -112,
+                "width": 250,
+                "height": 190
+              },
+              "attributes": [
+                "8123856c-ac1b-4572-930f-b382f69fa7f8",
+                "0fa74a0a-cc60-4e38-9b90-adf6ad860efb",
+                "3f9aeba3-8ecd-4f04-a558-45ec3dbef359"
+              ],
+              "methods": [
+                "35bf0100-befa-42b2-a306-5456941f962e",
+                "689d3217-e212-475f-aeda-c9ea3ecb9e06"
+              ]
+            },
+            "8123856c-ac1b-4572-930f-b382f69fa7f8": {
+              "id": "8123856c-ac1b-4572-930f-b382f69fa7f8",
+              "name": "id_pedido",
+              "type": "ClassAttribute",
+              "owner": "718c8910-dfb4-40a7-8d6f-015d3b4bd554",
+              "bounds": {
+                "x": 33.5,
+                "y": -71.5,
+                "width": 249,
+                "height": 30
+              },
+              "code": "",
+              "visibility": "private",
+              "attributeType": "str",
+              "implementationType": "none",
+              "stateMachineId": "",
+              "quantumCircuitId": "",
+              "isOptional": false,
+              "isDerived": false,
+              "isId": false,
+              "isExternalId": false
+            },
+            "0fa74a0a-cc60-4e38-9b90-adf6ad860efb": {
+              "id": "0fa74a0a-cc60-4e38-9b90-adf6ad860efb",
+              "name": "fecha",
+              "type": "ClassAttribute",
+              "owner": "718c8910-dfb4-40a7-8d6f-015d3b4bd554",
+              "bounds": {
+                "x": 33.5,
+                "y": -41.5,
+                "width": 249,
+                "height": 30
+              },
+              "code": "",
+              "visibility": "public",
+              "attributeType": "date",
+              "implementationType": "none",
+              "stateMachineId": "",
+              "quantumCircuitId": "",
+              "isOptional": false,
+              "isDerived": false,
+              "isId": false,
+              "isExternalId": false
+            },
+            "3f9aeba3-8ecd-4f04-a558-45ec3dbef359": {
+              "id": "3f9aeba3-8ecd-4f04-a558-45ec3dbef359",
+              "name": "total",
+              "type": "ClassAttribute",
+              "owner": "718c8910-dfb4-40a7-8d6f-015d3b4bd554",
+              "bounds": {
+                "x": 33.5,
+                "y": -11.5,
+                "width": 249,
+                "height": 30
+              },
+              "code": "",
+              "visibility": "public",
+              "attributeType": "float",
+              "implementationType": "none",
+              "stateMachineId": "",
+              "quantumCircuitId": "",
+              "isOptional": false,
+              "isDerived": false,
+              "isId": false,
+              "isExternalId": false
+            },
+            "35bf0100-befa-42b2-a306-5456941f962e": {
+              "id": "35bf0100-befa-42b2-a306-5456941f962e",
+              "name": "+ crear_pedido(): void",
+              "type": "ClassMethod",
+              "owner": "718c8910-dfb4-40a7-8d6f-015d3b4bd554",
+              "bounds": {
+                "x": 33.5,
+                "y": 18.5,
+                "width": 249,
+                "height": 30
+              },
+              "code": "",
+              "visibility": "public",
+              "attributeType": "str",
+              "implementationType": "none",
+              "stateMachineId": "",
+              "quantumCircuitId": "",
+              "isOptional": false,
+              "isDerived": false,
+              "isId": false,
+              "isExternalId": false
+            },
+            "689d3217-e212-475f-aeda-c9ea3ecb9e06": {
+              "id": "689d3217-e212-475f-aeda-c9ea3ecb9e06",
+              "name": "+ calcular_total(): float",
+              "type": "ClassMethod",
+              "owner": "718c8910-dfb4-40a7-8d6f-015d3b4bd554",
+              "bounds": {
+                "x": 33.5,
+                "y": 48.5,
+                "width": 249,
+                "height": 30
+              },
+              "code": "",
+              "visibility": "public",
+              "attributeType": "str",
+              "implementationType": "none",
+              "stateMachineId": "",
+              "quantumCircuitId": "",
+              "isOptional": false,
+              "isDerived": false,
+              "isId": false,
+              "isExternalId": false
+            },
+            "b7d25eac-4a20-4ade-97d4-f9a54d5b6773": {
+              "id": "b7d25eac-4a20-4ade-97d4-f9a54d5b6773",
+              "name": "Pago",
+              "type": "Class",
+              "owner": null,
+              "bounds": {
+                "x": 37,
+                "y": 246,
+                "width": 270,
+                "height": 220
+              },
+              "attributes": [
+                "6df1253f-7f8c-40f9-925f-0b1d31a4f387",
+                "fe0606cd-ddb9-4ef4-b946-ee39f8c6c553",
+                "59b5e817-396d-4035-8208-c99fbdbed583"
+              ],
+              "methods": [
+                "4c7b9367-8d7f-4b7d-84df-b1f02ff21305",
+                "9d4b827c-b625-4550-a422-b3e801711f62",
+                "43664934-457b-4203-af18-25c5421f8544"
+              ]
+            },
+            "6df1253f-7f8c-40f9-925f-0b1d31a4f387": {
+              "id": "6df1253f-7f8c-40f9-925f-0b1d31a4f387",
+              "name": "id_pago",
+              "type": "ClassAttribute",
+              "owner": "b7d25eac-4a20-4ade-97d4-f9a54d5b6773",
+              "bounds": {
+                "x": 37.5,
+                "y": 286.5,
+                "width": 269,
+                "height": 30
+              },
+              "code": "",
+              "visibility": "private",
+              "attributeType": "int",
+              "implementationType": "none",
+              "stateMachineId": "",
+              "quantumCircuitId": "",
+              "isOptional": false,
+              "isDerived": false,
+              "isId": false,
+              "isExternalId": false
+            },
+            "fe0606cd-ddb9-4ef4-b946-ee39f8c6c553": {
+              "id": "fe0606cd-ddb9-4ef4-b946-ee39f8c6c553",
+              "name": "abono",
+              "type": "ClassAttribute",
+              "owner": "b7d25eac-4a20-4ade-97d4-f9a54d5b6773",
+              "bounds": {
+                "x": 37.5,
+                "y": 316.5,
+                "width": 269,
+                "height": 30
+              },
+              "code": "",
+              "visibility": "public",
+              "attributeType": "float",
+              "implementationType": "none",
+              "stateMachineId": "",
+              "quantumCircuitId": "",
+              "isOptional": false,
+              "isDerived": false,
+              "isId": false,
+              "isExternalId": false
+            },
+            "59b5e817-396d-4035-8208-c99fbdbed583": {
+              "id": "59b5e817-396d-4035-8208-c99fbdbed583",
+              "name": "fecha_de_abono",
+              "type": "ClassAttribute",
+              "owner": "b7d25eac-4a20-4ade-97d4-f9a54d5b6773",
+              "bounds": {
+                "x": 37.5,
+                "y": 346.5,
+                "width": 269,
+                "height": 30
+              },
+              "code": "",
+              "visibility": "public",
+              "attributeType": "date",
+              "implementationType": "none",
+              "stateMachineId": "",
+              "quantumCircuitId": "",
+              "isOptional": false,
+              "isDerived": false,
+              "isId": false,
+              "isExternalId": false
+            },
+            "4c7b9367-8d7f-4b7d-84df-b1f02ff21305": {
+              "id": "4c7b9367-8d7f-4b7d-84df-b1f02ff21305",
+              "name": "+ procesar_pago(): bool",
+              "type": "ClassMethod",
+              "owner": "b7d25eac-4a20-4ade-97d4-f9a54d5b6773",
+              "bounds": {
+                "x": 37.5,
+                "y": 376.5,
+                "width": 269,
+                "height": 30
+              },
+              "code": "",
+              "visibility": "public",
+              "attributeType": "str",
+              "implementationType": "none",
+              "stateMachineId": "",
+              "quantumCircuitId": "",
+              "isOptional": false,
+              "isDerived": false,
+              "isId": false,
+              "isExternalId": false
+            },
+            "9d4b827c-b625-4550-a422-b3e801711f62": {
+              "id": "9d4b827c-b625-4550-a422-b3e801711f62",
+              "name": "+ emitir_recibo(): void",
+              "type": "ClassMethod",
+              "owner": "b7d25eac-4a20-4ade-97d4-f9a54d5b6773",
+              "bounds": {
+                "x": 37.5,
+                "y": 406.5,
+                "width": 269,
+                "height": 30
+              },
+              "code": "",
+              "visibility": "public",
+              "attributeType": "str",
+              "implementationType": "none",
+              "stateMachineId": "",
+              "quantumCircuitId": "",
+              "isOptional": false,
+              "isDerived": false,
+              "isId": false,
+              "isExternalId": false
+            },
+            "43664934-457b-4203-af18-25c5421f8544": {
+              "id": "43664934-457b-4203-af18-25c5421f8544",
+              "name": "+ emitir_saldo_por_pagar: float",
+              "type": "ClassMethod",
+              "owner": "b7d25eac-4a20-4ade-97d4-f9a54d5b6773",
+              "bounds": {
+                "x": 37.5,
+                "y": 436.5,
+                "width": 269,
+                "height": 30
+              },
+              "code": "",
+              "visibility": "public",
+              "attributeType": "str",
+              "implementationType": "none",
+              "stateMachineId": "",
+              "quantumCircuitId": "",
+              "isOptional": false,
+              "isDerived": false,
+              "isId": false,
+              "isExternalId": false
+            }
+          },
+          "relationships": {
+            "49c23e4c-aa54-4f2e-a314-f37ff8636bcf": {
+              "id": "49c23e4c-aa54-4f2e-a314-f37ff8636bcf",
+              "name": "",
+              "type": "ClassBidirectional",
+              "owner": null,
+              "bounds": {
+                "x": -205,
+                "y": -29,
+                "width": 238,
+                "height": 31
+              },
+              "path": [
+                {
+                  "x": 238,
+                  "y": 10
+                },
+                {
+                  "x": 0,
+                  "y": 10
+                }
+              ],
+              "source": {
+                "direction": "Left",
+                "element": "718c8910-dfb4-40a7-8d6f-015d3b4bd554",
+                "multiplicity": "",
+                "role": ""
+              },
+              "target": {
+                "direction": "Right",
+                "element": "dfe3e910-a74e-43ea-914c-85e2af261abe",
+                "multiplicity": "",
+                "role": ""
+              },
+              "isManuallyLayouted": false
+            },
+            "e4527ebc-2fab-4c55-af51-e20ec9f65563": {
+              "id": "e4527ebc-2fab-4c55-af51-e20ec9f65563",
+              "name": "",
+              "type": "ClassBidirectional",
+              "owner": null,
+              "bounds": {
+                "x": 154,
+                "y": -329,
+                "width": 10,
+                "height": 217
+              },
+              "path": [
+                {
+                  "x": 5,
+                  "y": 0
+                },
+                {
+                  "x": 5,
+                  "y": 217
+                }
+              ],
+              "source": {
+                "direction": "Down",
+                "element": "13e5583a-df2e-47c6-bb8c-2f8b39cfb025",
+                "multiplicity": "",
+                "role": ""
+              },
+              "target": {
+                "direction": "Up",
+                "element": "718c8910-dfb4-40a7-8d6f-015d3b4bd554",
+                "multiplicity": "",
+                "role": ""
+              },
+              "isManuallyLayouted": false
+            },
+            "bd14d704-c9ec-43fd-bed0-227dd1aad6d1": {
+              "id": "bd14d704-c9ec-43fd-bed0-227dd1aad6d1",
+              "name": "",
+              "type": "ClassBidirectional",
+              "owner": null,
+              "bounds": {
+                "x": 155,
+                "y": 78,
+                "width": 34.015625,
+                "height": 177
+              },
+              "path": [
+                {
+                  "x": 5,
+                  "y": 0
+                },
+                {
+                  "x": 5,
+                  "y": 168
+                }
+              ],
+              "source": {
+                "direction": "Down",
+                "element": "718c8910-dfb4-40a7-8d6f-015d3b4bd554",
+                "multiplicity": "1",
+                "role": ""
+              },
+              "target": {
+                "direction": "Up",
+                "element": "b7d25eac-4a20-4ade-97d4-f9a54d5b6773",
+                "multiplicity": "1..*",
+                "role": ""
+              },
+              "isManuallyLayouted": false
+            }
+          },
+          "assessments": {}
+        },
+        "lastUpdate": "2026-04-24T02:27:02.267Z"
+      },
+      {
+        "id": "38468ecb-0577-45c8-8b23-aebe3bd22ebd",
+        "title": "Ex 4",
+        "model": {
+          "version": "3.0.0",
+          "type": "ClassDiagram",
+          "size": {
+            "width": 620,
+            "height": 860
+          },
+          "interactive": {
+            "elements": {},
+            "relationships": {}
+          },
+          "elements": {
+            "1defc643-d242-45c5-b0c7-65a3902990df": {
+              "id": "1defc643-d242-45c5-b0c7-65a3902990df",
+              "name": "",
+              "type": "Class",
+              "owner": null,
+              "bounds": {
+                "x": -290,
+                "y": -410,
+                "width": 160,
+                "height": 100
+              },
+              "attributes": [
+                "aa9a09a2-aebc-45da-a4cc-ae296093a726"
+              ],
+              "methods": [
+                "c1d0fb03-656c-4ca5-b994-e4d92cd50913"
+              ]
+            },
+            "aa9a09a2-aebc-45da-a4cc-ae296093a726": {
+              "id": "aa9a09a2-aebc-45da-a4cc-ae296093a726",
+              "name": "attribute",
+              "type": "ClassAttribute",
+              "owner": "1defc643-d242-45c5-b0c7-65a3902990df",
+              "bounds": {
+                "x": -289.5,
+                "y": -369.5,
+                "width": 159,
+                "height": 30
+              },
+              "code": "",
+              "visibility": "public",
+              "attributeType": "str",
+              "implementationType": "none",
+              "stateMachineId": "",
+              "quantumCircuitId": "",
+              "isOptional": false,
+              "isDerived": false,
+              "isId": false,
+              "isExternalId": false
+            },
+            "c1d0fb03-656c-4ca5-b994-e4d92cd50913": {
+              "id": "c1d0fb03-656c-4ca5-b994-e4d92cd50913",
+              "name": "+ method()",
+              "type": "ClassMethod",
+              "owner": "1defc643-d242-45c5-b0c7-65a3902990df",
+              "bounds": {
+                "x": -289.5,
+                "y": -339.5,
+                "width": 159,
+                "height": 30
+              },
+              "code": "",
+              "visibility": "public",
+              "attributeType": "str",
+              "implementationType": "none",
+              "stateMachineId": "",
+              "quantumCircuitId": "",
+              "isOptional": false,
+              "isDerived": false,
+              "isId": false,
+              "isExternalId": false
+            }
+          },
+          "relationships": {},
+          "assessments": {}
+        },
+        "lastUpdate": "2026-04-24T02:27:11.173Z"
+      }
+    ],
+    "ObjectDiagram": [
+      {
+        "id": "980f5310-f477-46e0-9d95-38eb571c4a5f",
+        "title": "Object Diagram",
+        "model": {
+          "version": "3.0.0",
+          "type": "ObjectDiagram",
+          "size": {
+            "width": 1400,
+            "height": 740
+          },
+          "elements": {},
+          "relationships": {},
+          "interactive": {
+            "elements": {},
+            "relationships": {}
+          },
+          "assessments": {}
+        },
+        "lastUpdate": "2026-04-26T01:06:25.798Z"
+      }
+    ],
+    "StateMachineDiagram": [
+      {
+        "id": "dfec87ba-8363-44d4-ab11-d23207fa120e",
+        "title": "State Machine Diagram",
+        "model": {
+          "version": "3.0.0",
+          "type": "StateMachineDiagram",
+          "size": {
+            "width": 1400,
+            "height": 740
+          },
+          "elements": {},
+          "relationships": {},
+          "interactive": {
+            "elements": {},
+            "relationships": {}
+          },
+          "assessments": {}
+        },
+        "lastUpdate": "2026-04-26T01:06:25.798Z"
+      }
+    ],
+    "AgentDiagram": [
+      {
+        "id": "897b5e7d-863a-4fe6-93a7-7ce18fe65162",
+        "title": "Agent Diagram",
+        "model": {
+          "version": "3.0.0",
+          "type": "AgentDiagram",
+          "size": {
+            "width": 1400,
+            "height": 740
+          },
+          "elements": {},
+          "relationships": {},
+          "interactive": {
+            "elements": {},
+            "relationships": {}
+          },
+          "assessments": {}
+        },
+        "lastUpdate": "2026-04-26T01:06:25.798Z"
+      }
+    ],
+    "GUINoCodeDiagram": [
+      {
+        "id": "e558beec-5e61-4901-815e-3ce00f2fb459",
+        "title": "GUI Diagram",
+        "model": {
+          "pages": [
+            {
+              "name": "Home",
+              "frames": [
+                {
+                  "component": {
+                    "type": "wrapper",
+                    "stylable": [
+                      "background",
+                      "background-color",
+                      "background-image",
+                      "background-repeat",
+                      "background-attachment",
+                      "background-position",
+                      "background-size"
+                    ],
+                    "components": [],
+                    "head": {
+                      "type": "head"
+                    },
+                    "docEl": {
+                      "tagName": "html"
+                    }
+                  }
+                }
+              ]
+            }
+          ],
+          "styles": [],
+          "assets": [],
+          "symbols": [],
+          "version": "0.21.13"
+        },
+        "lastUpdate": "2026-04-26T01:06:25.798Z"
+      }
+    ],
+    "QuantumCircuitDiagram": [
+      {
+        "id": "617d48d1-2bf3-402d-998e-3b228ffab347",
+        "title": "Quantum Circuit",
+        "model": {
+          "cols": [],
+          "gates": [],
+          "gateMetadata": {},
+          "initialStates": [],
+          "version": "1.0.0"
+        },
+        "lastUpdate": "2026-04-26T01:06:25.798Z"
+      }
+    ]
+  },
+  "settings": {
+    "defaultDiagramType": "ClassDiagram",
+    "autoSave": true,
+    "collaborationEnabled": false
+  }
+}
